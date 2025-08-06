@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Farmer's Report Assistant</title>
+    <link rel="stylesheet" href="Styling.css">
+</head>
+<body>
+
+    <header>
+        <h1>AI Farmer's Report Assistant</h1>
+        <p>Enter your location for a detailed weather report and farming advice</p>
+    </header>
+
+    <main>
+        <div class="input-section">
+            <input type="text" id="locationInput" placeholder="Enter your city">
+            <button id="getReportBtn">Get Report</button>
+        </div>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="results" class="results-section hidden">
+            <!-- Section for Current Weather -->
+            <div id="currentWeather">
+                <h2>Current Conditions</h2>
+                <p id="current-weather-info"></p>
+            </div>
+            
+            <!-- Section for the 7-Day Forecast -->
+            <div id="forecast">
+                <h2>7-Day Forecast</h2>
+                <table id="forecast-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>High (°C)</th>
+                            <th>Low (°C)</th>
+                            <th>Precipitation (mm)</th>
+                            <th>Conditions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Forecast data will be inserted here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- The AI Report -->
+            <div id="aiReport">
+                <h2>AI Farming Report</h2>
+                <p id="report-text"></p>
+            </div>
+
+            <!-- External News Links -->
+            <div id="newsLinks">
+                <h2>Cross-Reference with News Channels</h2>
+                <p>Check these sources for more detailed analysis and news:</p>
+                <div id="links-container"></div>
+            </div>
+        </div>
+
+        <div id="error" class="error-message hidden"></div>
+    </main>
+
+    <script src="Javascript.js"></script>
+</body>
+</html>
